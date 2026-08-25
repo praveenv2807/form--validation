@@ -1,2 +1,2 @@
-Form validation is developed to gain in how javaScript work to validate the correctness that user 
+Form validation
 
